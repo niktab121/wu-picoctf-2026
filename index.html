@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>picoCTF 2026 Writeups - K1llTh3m</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>picoCTF 2026</h1>
+                <img src="newkill.jpeg" alt="newkill logo" class="logo-image">
+                <p class="subtitle">by K1llTh3m</p>
+            </div>
+            
+            <!-- Hamburger Menu -->
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Navigation -->
+            <nav class="nav" id="nav">
+                <a href="#all" class="nav-link active" data-category="all">All</a>
+                <a href="#web" class="nav-link" data-category="Web">Web</a>
+                <a href="#crypto" class="nav-link" data-category="crypto">Crypto</a>
+                <a href="#biniary" class="nav-link" data-category="biniary">Binary</a>
+                <a href="#reverse" class="nav-link" data-category="reverse">Reverse</a>
+                <a href="#forensic" class="nav-link" data-category="forensic">Forensic</a>
+                <a href="#blockchains" class="nav-link" data-category="Blockchains">Blockchain</a>
+                <a href="#skills" class="nav-link" data-category="gENERAL sKILL">Skills</a>
+                <a href="#about" class="nav-link" id="aboutLink">About</a>
+            </nav>
+
+            <!-- Theme Toggle -->
+            <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <input 
+                type="text" 
+                id="searchInput" 
+                class="search-box" 
+                placeholder="Search a writeup..."
+                aria-label="Search"
+            >
+            <div class="filter-info">
+                <span id="resultCount">50 writeups</span>
+            </div>
+        </div>
+
+        <!-- Writeups Grid -->
+        <div class="writeups-grid" id="writeupsGrid">
+            <!-- Cards générées par JavaScript -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="emptyState" style="display: none;">
+            <h2>No writeup found</h2>
+            <p>Try another search</p>
+        </div>
+
+        <!-- About Section -->
+        <section class="about-section" id="about" style="display: none;">
+            <div class="about-container">
+                <h2>About</h2>
+                <div class="about-content">
+                    <p>
+                        Welcome to <strong>picoCTF 2026 Writeups</strong>, a comprehensive and detailed collection 
+                        of solutions for picoCTF 2026 CTF challenges.
+                    </p>
+                    
+                    <h3>📊 Statistics</h3>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number">52</div>
+                            <div class="stat-label">Challenges Solved</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">7</div>
+                            <div class="stat-label">Categories</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Completed</div>
+                        </div>
+                    </div>
+
+                    <h3>🎯 Covered Categories</h3>
+                    <ul class="categories-list">
+                        <li><strong>Web</strong> - Web vulnerabilities, SQL injection, XSS, authentication</li>
+                        <li><strong>Crypto</strong> - Cryptanalysis, RSA, encryption, decryption</li>
+                        <li><strong>Binary</strong> - Reverse engineering, buffer overflow, exploitation</li>
+                        <li><strong>Reverse Engineering</strong> - Decompilation, obfuscation, static analysis</li>
+                        <li><strong>Blockchain</strong> - Solidity smart contracts, DeFi vulnerabilities</li>
+                        <li><strong>Forensic</strong> - Disk analysis, Git forensics, steganography</li>
+                        <li><strong>General Skills</strong> - Encodings, system permissions, networking</li>
+                    </ul>
+
+                    <h3>🔍 Features</h3>
+                    <ul class="features-list">
+                        <li>✓ Fast and intuitive search interface</li>
+                        <li>✓ Category filtering</li>
+                        <li>✓ Detailed writeups with complete explanations</li>
+                        <li>✓ Source code and exploitation scripts</li>
+                        <li>✓ Dark/Light theme</li>
+                        <li>✓ Responsive design (mobile, tablet, desktop)</li>
+                    </ul>
+
+                    <h3>👨‍💻 Author</h3>
+                    <p>
+                        Created by <strong>K1llTh3m</strong> 
+                    </p>
+
+                    <div class="about-footer">
+                        <p>
+                            All challenges and flags are the result of personal exploitation and analysis work. 
+                            Each writeup contains a detailed approach to solving.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-header">
+                <h2 id="modalTitle"></h2>
+                <span class="modal-category" id="modalCategory"></span>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-footer">
+                <a class="modal-link" id="modalLink" target="_blank">View full file</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 picoCTF Writeups - K1llTh3m | Challenges Solved: <span id="totalCount">50</span></p>
+    </footer>
+    <!-- embedded data file containing markdown contents -->
+    <script src="data.js"></script>    <script src="script.js"></script>
+</body>
+</html>
